@@ -1,0 +1,66 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Oxanium:wght@200..800&display=swap');
+
+.logo{
+    width: 200px;
+}
+h2{
+    font-size: 35px;
+    font-family: "Geom", sans-serif;
+    text-align: center;
+    font-weight: 400;
+}
+p{
+    font-size:16px;
+    text-align: center;
+}
+div .watch-p{
+    color: white;
+    font-size: 18px;
+    background-color: rgb(191, 157, 116);
+    height: 28px;
+}
+
+div .img1{
+    width: 275px;
+    height: 300px;
+}
+div .img2{
+    width: 275px;
+    height: 335px;
+}
+
+.big-img{
+    height: 750px;
+    background: url(../img/big\ .jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.big-img .big-p{
+   color: white;
+   font-weight:500;
+   font-size:50px;
+   font-family: "Geom", sans-serif;
+   text-align: center;
+}
+.big-img .big-p2{
+    color: rgb(8, 0, 0);
+    font-size:32px;
+    text-align: center;
+}
+
+.big-p3{
+    background-color: rgba(0, 0, 0, 0.069);
+    text-align: justify;
+}
+
+.big-p3 .s1{
+    font-weight: 800;
+    font-size: 40px;
+    font-family: "Geom", sans-serif;
+}
+
+.big-p3 .s2{
+    color:red;
+}
